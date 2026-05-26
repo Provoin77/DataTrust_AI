@@ -1,0 +1,1220 @@
+{
+  "project": "DataTrust AI Platform",
+  "model_version": "v10_text_vs_ml_classification",
+  "created_at": "2026-05-17T17:57:21.148162Z",
+  "token": "DTAI",
+  "expected_labels": [
+    "finance",
+    "medical",
+    "ecommerce",
+    "text",
+    "geospatial",
+    "iot",
+    "ml_classification",
+    "tabular_general"
+  ],
+  "models": {
+    "dataset_type_model": {
+      "file": "dataset_type_model.joblib",
+      "type": "TF-IDF + TFIDF_LogReg_C0.30 with v10 text/ml-classification profile rules",
+      "classes": [
+        "ecommerce",
+        "finance",
+        "geospatial",
+        "iot",
+        "medical",
+        "ml_classification",
+        "tabular_general",
+        "text"
+      ],
+      "random_split_metrics": {
+        "train_accuracy": 0.9583333333333334,
+        "test_accuracy": 0.965,
+        "test_f1_macro": 0.9719964909040539,
+        "conf_mean": 0.5360911737365349,
+        "conf_median": 0.5228098076007061,
+        "conf_p90": 0.8026259681867217,
+        "conf_max": 0.8425344048658454,
+        "entropy_mean": 0.726666437782136
+      },
+      "group_cv_metrics": {
+        "group_cv_f1_macro_mean": 0.933751050326873,
+        "group_cv_f1_macro_std": 0.042747709303862486,
+        "folds": [
+          {
+            "fold": 1,
+            "accuracy": 0.9592592592592593,
+            "f1_macro": 0.9728859968544994,
+            "test_size": 270,
+            "test_groups": 27,
+            "conf_mean": 0.5111259568043868,
+            "conf_median": 0.484751008959626,
+            "conf_p90": 0.7736853063320831,
+            "conf_max": 0.8262058945474509,
+            "entropy_mean": 0.751599892699911
+          },
+          {
+            "fold": 2,
+            "accuracy": 0.85,
+            "f1_macro": 0.8742787910556,
+            "test_size": 260,
+            "test_groups": 26,
+            "conf_mean": 0.5059361648860672,
+            "conf_median": 0.5008832908784066,
+            "conf_p90": 0.7683151788099069,
+            "conf_max": 0.834006800954564,
+            "entropy_mean": 0.7573364229246289
+          },
+          {
+            "fold": 3,
+            "accuracy": 0.9555555555555556,
+            "f1_macro": 0.9540883630705199,
+            "test_size": 270,
+            "test_groups": 27,
+            "conf_mean": 0.5127414332826041,
+            "conf_median": 0.4950053181065628,
+            "conf_p90": 0.776319621373205,
+            "conf_max": 0.8231341565857355,
+            "entropy_mean": 0.7456820816225208
+          }
+        ]
+      }
+    },
+    "price_model": {
+      "file": "price_model.joblib",
+      "type": "RandomForestRegressor",
+      "target": "recommended_price_dtai",
+      "currency": "DTAI",
+      "train_metrics": {
+        "MAE": 21.8869300516074,
+        "RMSE": 29.68022312897527,
+        "R2": 0.9849481659880186,
+        "MAPE_percent": 3.66347479768447
+      },
+      "test_metrics": {
+        "MAE": 39.24392947592523,
+        "RMSE": 51.261568773566914,
+        "R2": 0.9533630357660089,
+        "MAPE_percent": 6.082644160020901
+      },
+      "note": "Weak supervision from transparent DataTrust AI business pricing formula on dataset profiles."
+    },
+    "ml_readiness_model": {
+      "file": "ml_readiness_model.joblib",
+      "type": "RandomForestClassifier",
+      "classes": [
+        "needs_cleaning",
+        "poor",
+        "ready"
+      ],
+      "test_metrics": {
+        "train_accuracy": 0.9962121212121212,
+        "test_accuracy": 0.9962121212121212,
+        "test_f1_macro": 0.9966137566137566
+      },
+      "cv_f1_macro_scores": [
+        0.9762854394905528,
+        0.9898010486245781,
+        0.9957397210723041,
+        0.9847664002574693,
+        0.9906319000694396
+      ],
+      "note": "Weak supervision from transparent readiness rules plus explicit edge-cases. Backend should combine model readiness with rule_readiness conservatively."
+    }
+  },
+  "train_sources_loaded": [
+    {
+      "repo": "alenc123/credit-card-fraud",
+      "label": "finance",
+      "shape": [
+        2000,
+        24
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "FreedomIntelligence/Disease_Database",
+      "label": "medical",
+      "shape": [
+        2000,
+        4
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "harmesh95/healthcare-disease-knowledge",
+      "label": "medical",
+      "shape": [
+        687,
+        18
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "gretelai/symptom_to_diagnosis",
+      "label": "medical",
+      "shape": [
+        853,
+        2
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "QuyenAnhDE/Diseases_Symptoms",
+      "label": "medical",
+      "shape": [
+        400,
+        4
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "dux-tecblic/symptom-disease-dataset",
+      "label": "medical",
+      "shape": [
+        2000,
+        2
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "drMurder/customer_churn_dataset",
+      "label": "ecommerce",
+      "shape": [
+        2000,
+        12
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "SetFit/amazon_reviews_multi_en",
+      "label": "ecommerce",
+      "shape": [
+        2000,
+        4
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "ag_news",
+      "label": "text",
+      "shape": [
+        2000,
+        2
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "imdb",
+      "label": "text",
+      "shape": [
+        2000,
+        2
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "ai-forever/ru-reviews-classification",
+      "label": "text",
+      "shape": [
+        2000,
+        4
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "Salesforce/wikitext",
+      "label": "text",
+      "shape": [
+        2000,
+        1
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "sklearn_breast_cancer",
+      "label": "medical",
+      "shape": [
+        569,
+        31
+      ],
+      "source_type": "sklearn_real"
+    },
+    {
+      "repo": "sklearn_diabetes",
+      "label": "medical",
+      "shape": [
+        442,
+        12
+      ],
+      "source_type": "sklearn_real"
+    },
+    {
+      "repo": "sklearn_iris",
+      "label": "ml_classification",
+      "shape": [
+        150,
+        6
+      ],
+      "source_type": "sklearn_real"
+    },
+    {
+      "repo": "sklearn_wine",
+      "label": "ml_classification",
+      "shape": [
+        178,
+        15
+      ],
+      "source_type": "sklearn_real"
+    },
+    {
+      "repo": "controlled_train_source_000",
+      "label": "finance",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_001",
+      "label": "finance",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_002",
+      "label": "finance",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_003",
+      "label": "finance",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_004",
+      "label": "finance",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_005",
+      "label": "finance",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_006",
+      "label": "finance",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_007",
+      "label": "finance",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_008",
+      "label": "medical",
+      "shape": [
+        1200,
+        16
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_009",
+      "label": "medical",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_010",
+      "label": "medical",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_011",
+      "label": "medical",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_012",
+      "label": "medical",
+      "shape": [
+        1200,
+        16
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_013",
+      "label": "medical",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_014",
+      "label": "medical",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_015",
+      "label": "medical",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_016",
+      "label": "ecommerce",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_017",
+      "label": "ecommerce",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_018",
+      "label": "ecommerce",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_019",
+      "label": "ecommerce",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_020",
+      "label": "ecommerce",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_021",
+      "label": "ecommerce",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_022",
+      "label": "ecommerce",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_023",
+      "label": "ecommerce",
+      "shape": [
+        1200,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_024",
+      "label": "text",
+      "shape": [
+        1200,
+        5
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_025",
+      "label": "text",
+      "shape": [
+        1200,
+        2
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_026",
+      "label": "text",
+      "shape": [
+        1200,
+        4
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_027",
+      "label": "text",
+      "shape": [
+        1200,
+        4
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_028",
+      "label": "text",
+      "shape": [
+        1200,
+        4
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_029",
+      "label": "text",
+      "shape": [
+        1200,
+        4
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_030",
+      "label": "text",
+      "shape": [
+        1200,
+        5
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_031",
+      "label": "text",
+      "shape": [
+        1200,
+        2
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_032",
+      "label": "geospatial",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_033",
+      "label": "geospatial",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_034",
+      "label": "geospatial",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_035",
+      "label": "geospatial",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_036",
+      "label": "geospatial",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_037",
+      "label": "geospatial",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_038",
+      "label": "geospatial",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_039",
+      "label": "geospatial",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_040",
+      "label": "iot",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_041",
+      "label": "iot",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_042",
+      "label": "iot",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_043",
+      "label": "iot",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_044",
+      "label": "iot",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_045",
+      "label": "iot",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_046",
+      "label": "iot",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_047",
+      "label": "iot",
+      "shape": [
+        1200,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_048",
+      "label": "ml_classification",
+      "shape": [
+        1200,
+        16
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_049",
+      "label": "ml_classification",
+      "shape": [
+        1200,
+        20
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_050",
+      "label": "ml_classification",
+      "shape": [
+        1200,
+        12
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_051",
+      "label": "ml_classification",
+      "shape": [
+        1200,
+        14
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_052",
+      "label": "ml_classification",
+      "shape": [
+        1200,
+        16
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_053",
+      "label": "ml_classification",
+      "shape": [
+        1200,
+        20
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_054",
+      "label": "ml_classification",
+      "shape": [
+        1200,
+        12
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_055",
+      "label": "ml_classification",
+      "shape": [
+        1200,
+        14
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_056",
+      "label": "tabular_general",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_057",
+      "label": "tabular_general",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_058",
+      "label": "tabular_general",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_059",
+      "label": "tabular_general",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_060",
+      "label": "tabular_general",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_061",
+      "label": "tabular_general",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_062",
+      "label": "tabular_general",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_train_source_063",
+      "label": "tabular_general",
+      "shape": [
+        1200,
+        7
+      ],
+      "source_type": "controlled_local"
+    }
+  ],
+  "unseen_sources_loaded": [
+    {
+      "repo": "ag_news",
+      "label": "text",
+      "shape": [
+        2000,
+        2
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "imdb",
+      "label": "text",
+      "shape": [
+        2000,
+        2
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "ai-forever/ru-reviews-classification",
+      "label": "text",
+      "shape": [
+        2000,
+        4
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "FreedomIntelligence/Disease_Database",
+      "label": "medical",
+      "shape": [
+        2000,
+        4
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "gretelai/symptom_to_diagnosis",
+      "label": "medical",
+      "shape": [
+        853,
+        2
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "SetFit/amazon_reviews_multi_en",
+      "label": "ecommerce",
+      "shape": [
+        2000,
+        4
+      ],
+      "source_type": "hf_real"
+    },
+    {
+      "repo": "controlled_unseen_source_000",
+      "label": "finance",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_001",
+      "label": "finance",
+      "shape": [
+        900,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_002",
+      "label": "finance",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_003",
+      "label": "finance",
+      "shape": [
+        900,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_004",
+      "label": "medical",
+      "shape": [
+        900,
+        16
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_005",
+      "label": "medical",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_006",
+      "label": "medical",
+      "shape": [
+        900,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_007",
+      "label": "medical",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_008",
+      "label": "ecommerce",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_009",
+      "label": "ecommerce",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_010",
+      "label": "ecommerce",
+      "shape": [
+        900,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_011",
+      "label": "ecommerce",
+      "shape": [
+        900,
+        6
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_012",
+      "label": "text",
+      "shape": [
+        900,
+        5
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_013",
+      "label": "text",
+      "shape": [
+        900,
+        2
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_014",
+      "label": "text",
+      "shape": [
+        900,
+        4
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_015",
+      "label": "text",
+      "shape": [
+        900,
+        4
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_016",
+      "label": "geospatial",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_017",
+      "label": "geospatial",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_018",
+      "label": "geospatial",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_019",
+      "label": "geospatial",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_020",
+      "label": "iot",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_021",
+      "label": "iot",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_022",
+      "label": "iot",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_023",
+      "label": "iot",
+      "shape": [
+        900,
+        8
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_024",
+      "label": "ml_classification",
+      "shape": [
+        900,
+        16
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_025",
+      "label": "ml_classification",
+      "shape": [
+        900,
+        20
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_026",
+      "label": "ml_classification",
+      "shape": [
+        900,
+        12
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_027",
+      "label": "ml_classification",
+      "shape": [
+        900,
+        14
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_028",
+      "label": "tabular_general",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_029",
+      "label": "tabular_general",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_030",
+      "label": "tabular_general",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    },
+    {
+      "repo": "controlled_unseen_source_031",
+      "label": "tabular_general",
+      "shape": [
+        900,
+        7
+      ],
+      "source_type": "controlled_local"
+    }
+  ],
+  "profile_samples_count": 800,
+  "value_profile_samples_count": 1056,
+  "edge_profile_samples_count": 256,
+  "readiness_distribution": {
+    "needs_cleaning": 452,
+    "ready": 347,
+    "poor": 257
+  },
+  "dataset_type_postprocessing": {
+    "text_rule": "text/title/review/body/content/abstract/comment columns => dataset_type=text, even if label exists",
+    "ml_classification_rule": "generic feature/x/metric/predictor columns + target => dataset_type=ml_classification",
+    "note": "Backend integration should keep the same v10 profile_text/rule logic to reproduce notebook validation."
+  },
+  "price_formula": {
+    "range_dtai": [
+      35,
+      2500
+    ],
+    "category_multipliers": {
+      "finance": 1.35,
+      "medical": 1.42,
+      "ecommerce": 1.18,
+      "text": 0.95,
+      "geospatial": 1.25,
+      "iot": 1.32,
+      "ml_classification": 1.12,
+      "tabular_general": 0.88
+    }
+  }
+}

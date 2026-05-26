@@ -1,0 +1,17 @@
+{
+  "name": "datatrust-ai-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "node:deploy": "./scripts/start-node-and-deploy.sh",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "@openzeppelin/contracts": "4.9.6",
+    "ethers": "6.13.4",
+    "hardhat": "2.22.19",
+    "solc": "0.8.20"
+  }
+}

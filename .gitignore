@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+uploads/
+node_modules/
+artifacts/
+cache/
+dist/
+.DS_Store

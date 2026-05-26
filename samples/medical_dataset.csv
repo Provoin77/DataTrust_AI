@@ -1,0 +1,121 @@
+patient_age,sex,diagnosis,symptoms,treatment_plan,systolic_bp,diastolic_bp,glucose_level,cholesterol_level,heart_rate,fever,cough,shortness_of_breath,clinical_severity,outcome,target_disease_present
+32,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",140,80,127,185,105,1,0,0,severe,improved,1
+22,male,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",116,78,129,279,96,1,0,0,severe,improved,1
+46,female,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",140,65,110,258,79,1,1,1,moderate,recovered,1
+45,female,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",118,70,167,174,80,0,1,1,severe,improved,1
+23,female,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",173,72,166,170,93,0,0,0,moderate,follow_up_required,1
+42,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",110,79,144,170,112,0,0,1,moderate,improved,1
+64,male,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",152,87,123,218,102,0,0,0,mild,follow_up_required,0
+49,male,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",164,89,139,206,101,0,0,1,mild,improved,0
+69,female,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",113,78,150,204,99,0,0,0,mild,improved,0
+35,male,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",173,81,179,252,81,0,0,0,mild,recovered,0
+32,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",125,92,86,248,82,1,1,1,severe,improved,1
+50,male,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",119,99,138,237,65,0,1,1,mild,improved,0
+18,female,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",169,76,199,177,113,0,0,0,mild,recovered,0
+65,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",174,98,70,232,89,1,0,1,moderate,recovered,1
+25,male,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",115,70,194,167,106,0,0,0,severe,recovered,1
+51,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",132,99,121,229,83,0,0,0,severe,improved,1
+33,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",133,69,156,155,95,0,0,1,severe,follow_up_required,1
+25,male,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",113,67,154,168,90,0,0,0,mild,follow_up_required,0
+78,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",165,91,118,174,64,1,1,1,severe,improved,1
+63,female,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",157,94,83,175,61,0,1,1,moderate,recovered,1
+49,male,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",129,99,184,185,85,0,0,0,mild,improved,0
+30,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",174,65,93,210,68,0,0,1,moderate,recovered,1
+39,female,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",105,89,137,266,76,0,0,0,severe,follow_up_required,1
+80,male,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",129,83,125,164,95,0,1,0,mild,follow_up_required,0
+79,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",112,97,90,197,62,0,0,0,mild,follow_up_required,0
+49,male,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",115,91,203,230,117,0,0,0,moderate,improved,1
+34,female,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",163,85,88,152,87,1,1,1,severe,follow_up_required,1
+30,male,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",173,78,199,217,66,0,1,1,mild,recovered,0
+65,female,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",125,93,209,227,97,0,0,0,severe,follow_up_required,1
+56,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",122,81,99,177,105,0,0,1,severe,recovered,1
+61,male,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",138,97,195,214,115,0,1,0,moderate,recovered,1
+18,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",121,105,137,191,105,0,0,0,mild,recovered,0
+37,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",152,102,107,260,66,1,0,0,mild,improved,0
+44,male,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",118,87,174,189,117,0,0,0,mild,improved,0
+21,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",147,91,133,218,68,1,1,1,severe,recovered,1
+66,male,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",165,79,121,267,80,0,1,1,mild,recovered,0
+21,male,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",156,86,141,167,107,0,0,0,severe,improved,1
+21,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",138,76,137,159,64,0,0,1,moderate,improved,1
+83,male,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",154,101,118,215,60,0,1,0,severe,follow_up_required,1
+43,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",160,69,154,230,100,0,0,0,moderate,follow_up_required,1
+70,female,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",156,83,102,199,84,0,0,0,mild,follow_up_required,0
+56,female,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",175,65,147,223,71,0,0,0,moderate,improved,1
+74,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",170,95,113,171,76,1,1,1,severe,follow_up_required,1
+60,male,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",135,84,127,200,67,1,1,1,mild,improved,0
+27,female,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",158,105,119,248,89,0,0,0,mild,improved,0
+46,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",171,94,82,213,116,0,0,1,moderate,follow_up_required,1
+58,female,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",169,92,210,264,115,0,0,0,mild,follow_up_required,0
+53,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",135,82,182,169,103,0,0,0,severe,recovered,1
+35,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",134,89,109,204,62,0,0,0,mild,recovered,0
+71,female,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",107,101,167,272,58,0,0,0,moderate,follow_up_required,1
+46,female,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",133,82,181,274,59,1,1,1,moderate,improved,1
+69,male,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",164,73,206,156,116,0,1,1,severe,follow_up_required,1
+21,male,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",159,73,188,196,61,0,0,0,moderate,improved,1
+53,female,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",137,70,190,154,105,0,0,1,moderate,recovered,1
+26,male,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",108,80,121,155,97,0,0,0,severe,recovered,1
+77,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",152,75,99,191,77,1,1,0,severe,improved,1
+68,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",114,102,132,176,102,0,0,0,mild,follow_up_required,0
+23,female,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",173,92,164,167,90,0,1,0,moderate,recovered,1
+73,female,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",163,74,181,195,104,1,1,1,severe,follow_up_required,1
+52,female,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",164,92,138,232,112,0,1,1,mild,improved,0
+75,male,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",164,101,167,236,59,0,0,0,moderate,improved,1
+61,female,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",140,100,72,282,118,0,0,1,moderate,improved,1
+48,female,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",167,93,74,173,76,0,0,0,severe,improved,1
+78,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",159,100,154,240,102,0,0,0,severe,recovered,1
+58,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",173,76,119,205,105,0,0,0,severe,follow_up_required,1
+54,male,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",129,83,128,242,69,0,0,0,mild,recovered,0
+55,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",167,71,73,222,88,1,1,1,moderate,improved,1
+61,male,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",111,81,192,179,110,1,1,1,moderate,recovered,1
+24,male,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",124,101,147,171,73,1,0,0,severe,recovered,1
+84,female,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",162,93,146,259,77,0,1,1,severe,recovered,1
+44,male,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",138,70,110,211,69,0,0,0,severe,follow_up_required,1
+78,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",109,79,143,222,102,0,1,0,moderate,follow_up_required,1
+43,female,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",119,99,127,188,116,0,0,1,moderate,follow_up_required,1
+54,female,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",120,94,147,253,118,0,0,0,severe,recovered,1
+73,female,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",137,66,93,208,101,1,1,1,severe,follow_up_required,1
+20,female,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",110,76,190,282,99,0,1,1,moderate,recovered,1
+73,female,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",116,95,159,254,79,0,0,0,moderate,follow_up_required,1
+81,female,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",156,100,79,266,63,0,0,1,moderate,follow_up_required,1
+18,female,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",157,68,118,282,81,0,0,0,mild,recovered,0
+52,male,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",141,93,194,181,59,0,0,0,mild,improved,0
+19,female,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",116,79,99,268,118,1,0,0,severe,improved,1
+83,female,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",158,95,190,212,87,0,0,0,severe,follow_up_required,1
+35,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",140,91,157,279,75,1,1,1,mild,improved,0
+56,female,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",124,93,207,273,80,0,1,1,severe,improved,1
+76,female,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",129,80,168,209,112,0,1,0,severe,improved,1
+67,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",168,67,102,278,95,0,0,1,moderate,recovered,1
+76,male,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",123,91,109,169,88,0,0,0,moderate,follow_up_required,1
+28,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",173,89,151,274,113,0,0,0,severe,improved,1
+47,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",160,71,95,263,68,0,0,1,mild,improved,0
+63,female,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",160,74,132,285,84,0,0,0,mild,follow_up_required,0
+66,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",168,102,106,209,87,1,1,1,severe,improved,1
+76,female,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",106,94,143,289,68,1,1,1,moderate,follow_up_required,1
+56,female,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",137,94,147,200,82,0,0,0,moderate,follow_up_required,1
+55,female,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",107,90,140,152,94,0,0,1,mild,follow_up_required,0
+81,female,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",134,103,160,206,98,0,0,0,severe,follow_up_required,1
+35,male,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",110,84,182,158,95,0,0,0,moderate,follow_up_required,1
+71,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",130,73,208,243,91,0,0,0,moderate,improved,1
+61,male,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",164,69,106,207,113,0,0,0,severe,improved,1
+29,female,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",106,81,207,181,87,1,1,1,moderate,follow_up_required,1
+51,female,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",152,71,129,270,59,0,1,1,severe,improved,1
+46,male,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",164,84,174,179,66,1,1,0,mild,recovered,0
+48,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",154,94,164,288,84,0,0,1,moderate,follow_up_required,1
+30,female,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",157,82,78,244,71,0,0,0,mild,follow_up_required,0
+65,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",112,90,140,198,65,0,0,0,mild,follow_up_required,0
+20,male,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",147,80,102,202,62,0,0,0,mild,improved,0
+36,male,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",140,74,103,288,74,0,0,0,mild,recovered,0
+63,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",146,66,114,217,61,1,1,1,mild,follow_up_required,0
+71,male,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",113,95,184,242,90,0,1,1,moderate,follow_up_required,1
+46,male,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",171,84,187,157,61,0,0,0,mild,improved,0
+74,male,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",115,85,107,166,66,0,0,1,severe,follow_up_required,1
+59,female,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",172,83,186,279,96,0,0,0,severe,follow_up_required,1
+45,female,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",162,79,175,236,110,0,0,0,moderate,improved,1
+50,female,diabetes,"high blood glucose, excessive thirst, frequent urination, fatigue","diet control, metformin, glucose monitoring",124,95,87,173,111,1,0,0,moderate,recovered,1
+25,female,hypertension,"high blood pressure, headache, dizziness, chest discomfort","ACE inhibitor, lifestyle changes, blood pressure monitoring",120,91,160,258,113,0,1,0,moderate,improved,1
+31,male,pneumonia,"fever, cough, shortness of breath, chest pain","antibiotics, chest x-ray follow-up, oxygen therapy if needed",124,95,127,177,80,1,1,1,severe,improved,1
+32,female,asthma,"wheezing, cough, shortness of breath, chest tightness","inhaled bronchodilator, inhaled corticosteroid",133,92,76,218,59,0,1,1,severe,improved,1
+61,female,migraine,"severe headache, nausea, light sensitivity, blurred vision","analgesics, triptan therapy, trigger avoidance",105,76,106,252,62,0,0,1,severe,follow_up_required,1
+45,female,anemia,"fatigue, pale skin, weakness, shortness of breath","iron supplementation, complete blood count follow-up",158,94,157,190,81,0,0,1,severe,follow_up_required,1
+28,male,gastritis,"abdominal pain, nausea, acid reflux, bloating","proton pump inhibitor, dietary changes",124,75,82,170,75,0,0,0,moderate,improved,1
+45,male,arthritis,"joint pain, stiffness, swelling, limited mobility","anti-inflammatory therapy, physiotherapy",149,92,98,222,101,0,0,0,mild,recovered,0

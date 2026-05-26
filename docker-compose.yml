@@ -1,0 +1,88 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: datatrust_postgres
+    env_file:
+      - .env
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "${POSTGRES_HOST_PORT}:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  blockchain:
+    build:
+      context: ./contracts
+    container_name: datatrust_blockchain
+    ports:
+      - "8545:8545"
+    environment:
+      DEPLOYED_PATH: /shared/deployed.json
+    volumes:
+      - shared-data:/shared
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - >-
+          test -f /shared/deployed.json &&
+          curl -fsS -X POST http://127.0.0.1:8545
+          -H 'Content-Type: application/json'
+          --data '{"jsonrpc":"2.0","method":"eth_blockNumber","params":[],"id":1}' >/dev/null
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+
+  backend:
+    build:
+      context: ./backend
+    container_name: datatrust_backend
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: ${DATABASE_URL}
+      BLOCKCHAIN_RPC_URL: http://blockchain:8545
+      DEPLOYED_CONTRACTS_PATH: /shared/deployed.json
+      UPLOAD_DIR: /app/uploads
+      AI_MODEL_DIR: /app/app/ai_models
+      AI_MODEL_PATH: /app/app/ai_models/dataset_type_model.joblib
+      PLATFORM_EMAIL: platform@datatrust.local
+      PLATFORM_PASSWORD: platform123
+      DEFAULT_USER_ETH: "5"
+      DEFAULT_BUYER_DTAI: "50000"
+    volumes:
+      - shared-data:/shared
+      - uploaded-data:/app/uploads
+      - ai-models:/app/app/models
+    depends_on:
+      postgres:
+        condition: service_healthy
+      blockchain:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: datatrust_frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  postgres-data:
+  uploaded-data:
+  shared-data:
+  ai-models:
